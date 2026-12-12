@@ -6,6 +6,6 @@ memorial: true
 parishioner: true
 
 description:
-image:
+image: https://dev.holytrinityorthodox.church/media/api/v1/get-file/konogorov-a-p.jpeg
 biography_link:
 year: 2024
